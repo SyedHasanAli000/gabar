@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width,initial-scale=1" />
+	<title>Portfolio</title>
+	<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+	<nav class="nav">
+		<div class="logo">MyPortfolio</div>
+		<ul class="nav-links">
+			<li><a href="#home">Home</a></li>
+			<li><a href="#about">About</a></li>
+			<li><a href="#education">Education</a></li>
+			<li><a href="#skills">Skills</a></li>
+			<li><a href="#projects">Projects</a></li>
+			<li><a href="#contact">Contact</a></li>
+		</ul>
+		<button class="nav-toggle" aria-label="toggle menu">☰</button>
+	</nav>
+
+	<header id="home" class="hero">
+		<div class="hero-inner">
+			<div class="hero-left">
+				<h1>Hello, I'm a Web Developer</h1>
+				<p class="lead">I am currently taking a Web Development course where I am learning front‑end technologies, responsive design, and building small projects. I focus on creating modern, accessible, and high‑performance web experiences.</p>
+				<div class="hero-ctas">
+					<a href="#projects" class="btn">View Projects</a>
+					<a href="#contact" class="btn outline">Contact Me</a>
+				</div>
+			</div>
+			<div class="hero-right">
+				<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQFIMuvytASWArNejlINo4iNC6oTxd6XaZcA&s" alt="profile" />
+			</div>
+		</div>
+	</header>
+
+	<main>
+		<section id="about" class="section card">
+			<h2>About Me</h2>
+			<p>My name is Hasan. I am currently enrolled in a Web Development course where I am learning HTML, CSS, JavaScript, responsive design, and modern frameworks. Through hands‑on assignments and self‑directed projects I have gained practical experience building user interfaces, structuring semantic HTML, and styling with modern CSS techniques.</p>
+			<p>I have completed several small projects focused on front‑end layouts, API integration, and accessibility. In these projects I emphasized clean, maintainable code, accessible markup, and responsive layouts that work well on mobile and desktop. I enjoy solving UI challenges, improving user experience, and learning new tools that make development faster and more reliable.</p>
+			<p>My long‑term aim is to become a full‑stack developer: to expand my skills into backend development, databases, and deployment so I can build and ship complete web applications. Career goals: create an industry‑ready portfolio, take on freelance projects, and collaborate with teams to develop complex, production‑grade web apps.</p>
+		</section>
+
+		<section id="education" class="section card">
+			<h2>Education</h2>
+			<div class="edu-grid">
+				<div class="edu-left">
+					<h3>Web Development Course</h3>
+					<p>Institute: XYZ Academy</p>
+					<p>Duration: 6 months (ongoing)</p>
+					<p>Focus: HTML, CSS, JS, Responsive Design, Git</p>
+				</div>
+				<div class="edu-right">
+					<h3>Continuing</h3>
+					<p>Currently continuing advanced modules: React basics, Node.js introduction, and deployment.</p>
+				</div>
+			</div>
+
+			<div class="edu-more">
+				<div class="edu-item">
+					<h4>High School</h4>
+					<p>Science Stream — Completed</p>
+				</div>
+				<div class="edu-item">
+					<h4>Online Certifications</h4>
+					<p>Responsive Web Design, JS Essentials</p>
+				</div>
+				<div class="edu-item">
+					<h4>Workshops</h4>
+					<p>Frontend tools, Git & collaboration</p>
+				</div>
+				<div class="edu-item">
+					<h4>Personal Projects</h4>
+					<p>Small websites, clones, demos</p>
+				</div>
+			</div>
+		</section>
+
+		<section id="skills" class="section card">
+			<h2>Skills</h2>
+			<div class="skills-grid">
+				<div class="skill">HTML</div>
+				<div class="skill">CSS</div>
+				<div class="skill">JavaScript</div>
+				<div class="skill">Responsive Design</div>
+				<div class="skill">Git</div>
+				<div class="skill">React (learning)</div>
+			</div>
+		</section>
+
+		<section id="projects" class="section card">
+			<h2>Projects</h2>
+			<div class="projects-grid">
+				<div class="project">
+					<img src="https://images.unsplash.com/photo-1508921912186-1d1a45ebb3c1?q=80&w=800&auto=format&fit=crop" alt="Project 1">
+					<h3>Project One</h3>
+					<div class="proj-buttons">
+						<button class="btn small" onclick="toggleDetails(0)">Details</button>
+						<button class="btn small outline" onclick="openImage(0)">Open Image</button>
+					</div>
+					<div class="proj-detail" id="detail-0">
+						This project is a responsive multi-section portfolio template built with semantic HTML, CSS Grid/Flex and vanilla JavaScript.
+						Features: adaptive layouts, accessible navigation, interactive project toggles, and image lightbox behavior.
+						Role: design + front-end development. Tech: HTML5, modern CSS (Flex/Grid, variables), and plain JS for interactions.
+						Demo: (add your live URL) • Repo: (add your GitHub link)
+					</div>
+				</div>
+
+				<div class="project">
+					<img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=800&auto=format&fit=crop" alt="Project 2">
+					<h3>Project Two</h3>
+					<div class="proj-buttons">
+						<button class="btn small" onclick="toggleDetails(1)">Details</button>
+						<button class="btn small outline" onclick="openImage(1)">Open Image</button>
+					</div>
+					<div class="proj-detail" id="detail-1">
+						A small demo web app showcasing component-based layout, form handling and lightweight animations.
+						Highlights: responsive cards, hover states, and modular CSS. Improvements planned: convert to a React component and add tests.
+						Role: front-end implementation and UX polishing. Tech: HTML, CSS, JavaScript.
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section id="contact" class="section card">
+			<h2>Contact</h2>
+			<div style="display:flex;gap:20px;flex-wrap:wrap;align-items:flex-start;">
+				<form class="contact-form" style="flex:1;min-width:260px" onsubmit="event.preventDefault(); alert('Form submitted (demo)');">
+					<input type="text" name="name" placeholder="Your name" required />
+					<input type="email" name="email" placeholder="Email" required />
+					<textarea name="message" placeholder="Message" rows="5" required></textarea>
+					<button class="btn" type="submit">Send</button>
+				</form>
+
+				<aside style=" margin-left: 100px; width:520px;min-width:300px;background:rgba(255,255,255,0.02);padding:18px;border-radius:10px;border:1px solid rgba(255,255,255,0.04);">
+					<div style="display:flex;gap:12px;align-items:center;">
+						<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQFIMuvytASWArNejlINo4iNC6oTxd6XaZcA&s" alt="Hasan" style="width:78px;height:78px;border-radius:10px; object-fit:cover;border:2px solid rgba(255,255,255,0.04)" />
+						<div>
+							<h3 style="margin:0">Hasan</h3>
+							<p style="margin:4px 0 0;color:var(--muted)">Web dev student • Front‑end enthusiast</p>
+						</div>
+					</div>
+
+					<hr style="border:none;border-top:1px solid rgba(255,255,255,0.04);margin:12px 0" />
+
+					<p style="margin:0 0 8px"><strong>Email:</strong> <a href="mailto:sh5583495@mail.com" style="color:var(--accent);text-decoration:none">sh5583495.com</a></p>
+					<p style="margin:0 0 12px"><strong>Location:</strong> Karachi</p>
+
+					<div style="display:flex;gap:8px;margin-bottom:12px">
+						<a href="#" style="background:rgba(125,211,252,0.08);padding:8px;border-radius:8px;text-decoration:none;color:var(--accent)">LinkedIn Profile</a>
+						<a href="#" style="background:rgba(125,211,252,0.08);padding:8px;border-radius:8px;text-decoration:none;color:var(--accent)">GitHub Profile</a>
+					</div>
+
+					<p style="color:var(--muted);margin:0;font-size:14px">Quick info: Available for freelance • Open to internships • Fast learner</p>
+				</aside>
+			</div>
+		</section>
+	</main>
+
+	<footer class="footer">
+		<p>© 2026 MyPortfolio</p>
+	</footer>
+
+	<script>
+		// simple nav toggle
+		document.querySelector('.nav-toggle').addEventListener('click', () => {
+			document.querySelector('.nav-links').classList.toggle('open');
+		});
+
+		// project details toggle and open image
+		const imgs = [
+			'https://images.unsplash.com/photo-1508921912186-1d1a45ebb3c1?q=80&w=1200&auto=format&fit=crop',
+			'https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=1200&auto=format&fit=crop'
+		];
+
+		function toggleDetails(i){
+			const el = document.getElementById('detail-'+i);
+			el.style.display = (el.style.display === 'block') ? 'none' : 'block';
+		}
+		function openImage(i){
+			window.open(imgs[i], '_blank');
+		}
+	</script>
+</body>
+</html>
